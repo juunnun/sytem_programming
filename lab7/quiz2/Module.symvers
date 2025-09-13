@@ -1,0 +1,4 @@
+0xfe7853ff	sbuf_remove	/root/lab7/quiz2/sbuf	EXPORT_SYMBOL	
+0xce69a21f	sbuf_init	/root/lab7/quiz2/sbuf	EXPORT_SYMBOL	
+0xdda217f9	sbuf_deinit	/root/lab7/quiz2/sbuf	EXPORT_SYMBOL	
+0xa5d2d885	sbuf_insert	/root/lab7/quiz2/sbuf	EXPORT_SYMBOL	
